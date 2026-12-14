@@ -12,12 +12,23 @@ Metodo practico y disciplinado para crear aplicaciones Android y Windows en la c
 6. **Dato publico separado del interno.** Catalogos publicos en el repo; colas, checkpoints y datos personales se generan localmente y no se versionan.
 7. **Lenguaje segun la pieza.** Go para CLIs, servicios y binarios Windows de un solo archivo; Java puro sin Gradle para APK livianas; Python para preparar/validar datos; Rust solo si el rendimiento lo exige.
 
-## Documentos
+## Estructura y documentos
 
 - [docs/errores-biblioteca-lucas.md](docs/errores-biblioteca-lucas.md): los errores reales cometidos y como no repetirlos.
 - [docs/checklist-entrega-app.md](docs/checklist-entrega-app.md): lista de verificacion antes de entregar cualquier app.
 - [docs/android-sin-gradle.md](docs/android-sin-gradle.md): ruta de compilacion manual aapt2/javac/d8/zipalign/apksigner.
 - [docs/windows-go.md](docs/windows-go.md): ruta Windows con Go, Release de GitHub y firma.
+
+## Cómo se usa
+
+1. Antes de construir, lee los principios y el documento de errores:
+   son los golpes ya pagados, no teoría.
+2. Elige la ruta según la pieza: Android sin Gradle
+   (`docs/android-sin-gradle.md`) o Windows con Go (`docs/windows-go.md`).
+3. Compila, abre la app en emulador o aparato real y recorre la
+   pantalla principal antes de entregar nada.
+4. Cierra con la lista de `docs/checklist-entrega-app.md` completa y
+   evidencia de la verificación, no solo hashes.
 
 ## Repos de apps
 
