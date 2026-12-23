@@ -37,6 +37,41 @@ Méthode pratique et disciplinée pour créer des applications Android et Window
 
 Méthode en vigueur depuis le 2026-12-13. Sans données personnelles, clés ni tokens. Auteur : Lucas Mateo Tabares Franco. Licence MIT.
 
+
+---
+
+<!-- m374-mapa-visual -->
+## 🗺️ Carte visuelle du dépôt
+
+[![Last commit](https://img.shields.io/github/last-commit/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps/commits) [![Repo size](https://img.shields.io/github/repo-size/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps) [![Top language](https://img.shields.io/github/languages/top/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
+
+Cette carte résume seulement ce que le dépôt contient vraiment aujourd'hui : 27 fichiers dans l'arbre, langage principal — et licence MIT. Les badges ci-dessus sont dynamiques (dernier commit, taille et langage), pas des chiffres écrits à la main ; si le dépôt change, le badge change tout seul.
+
+### Architecture et flux, en un coup d'œil
+
+```mermaid
+flowchart LR
+  M["Méthode et erreurs documentées"]
+  CH["Check-list de livraison"]
+  D["App livrée et vérifiée"]
+  V["Vérification et preuves"]
+  M --> CH
+  CH --> D
+  D --> V
+```
+
+| Ce que vous cherchez | Où c'est | Comment l'utiliser / y entrer |
+|---|---|---|
+| Documentation (docs/) | [`docs/`](docs/) | Ouvrez le dossier ou fichier lié et suivez son README ou guide. |
+
+### Formes, plateformes et versions réelles
+
+| Forme / plateforme | Où c'est | Note honnête |
+|---|---|---|
+| Guías | [docs/](docs/) | Détail pas à pas dans les sections ci-dessus de ce README. |
+
+Auteur : **Lucas Mateo Tabares Franco** · Licence MIT · Dépôt : [`iglm/metodo-creacion-apps`](https://github.com/iglm/metodo-creacion-apps)
+
 <!-- donaciones-lucas-mateo -->
 ## Soutenir ce projet
 

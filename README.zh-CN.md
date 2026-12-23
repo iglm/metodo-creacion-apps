@@ -37,6 +37,41 @@
 
 方法自 2026-12-13 起生效。无个人数据、密钥或令牌。作者：Lucas Mateo Tabares Franco。MIT 许可证。
 
+
+---
+
+<!-- m374-mapa-visual -->
+## 🗺️ 仓库可视化地图
+
+[![Last commit](https://img.shields.io/github/last-commit/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps/commits) [![Repo size](https://img.shields.io/github/repo-size/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps) [![Top language](https://img.shields.io/github/languages/top/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
+
+这张地图只总结仓库今天真实包含的内容：树中 27 个文件、主要语言 —、许可证 MIT。上方徽章是 GitHub 动态徽章（最后提交、大小和语言），不是手写数字；仓库变化时徽章会自动变化。
+
+### 架构与流程一览
+
+```mermaid
+flowchart LR
+  M["方法与已记录的错误"]
+  CH["交付清单"]
+  D["已交付并验证的应用"]
+  V["验证与证据"]
+  M --> CH
+  CH --> D
+  D --> V
+```
+
+| 你想找什么 | 在哪里 | 如何使用／进入 |
+|---|---|---|
+| 文档（docs/） | [`docs/`](docs/) | 打开链接的文件夹或文件，并按其 README 或指南操作。 |
+
+### 真实的形态、平台与版本
+
+| 形态／平台 | 在哪里 | 诚实说明 |
+|---|---|---|
+| Guías | [docs/](docs/) | 本 README 上方章节有逐步详情。 |
+
+作者：**Lucas Mateo Tabares Franco** · 许可证 MIT · 仓库：[`iglm/metodo-creacion-apps`](https://github.com/iglm/metodo-creacion-apps)
+
 <!-- donaciones-lucas-mateo -->
 ## 支持这个项目
 

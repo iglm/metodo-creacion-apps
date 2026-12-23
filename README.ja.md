@@ -37,6 +37,41 @@
 
 2026-12-13 から有効なメソッド。個人データ、キー、トークンはありません。著者：Lucas Mateo Tabares Franco。MIT ライセンス。
 
+
+---
+
+<!-- m374-mapa-visual -->
+## 🗺️ リポジトリのビジュアルマップ
+
+[![Last commit](https://img.shields.io/github/last-commit/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps/commits) [![Repo size](https://img.shields.io/github/repo-size/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps) [![Top language](https://img.shields.io/github/languages/top/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
+
+このマップは、リポジトリが今日実際に含むものだけをまとめます：ツリー内の 27 ファイル、主言語 —、ライセンス MIT。上のバッジはGitHubの動的バッジ（最終コミット、サイズ、言語）で、手書きの数字ではありません。リポジトリが変わればバッジも自動で変わります。
+
+### アーキテクチャと流れの概要
+
+```mermaid
+flowchart LR
+  M["方法と記録された失敗"]
+  CH["納品チェックリスト"]
+  D["納品・検証済みアプリ"]
+  V["検証と証拠"]
+  M --> CH
+  CH --> D
+  D --> V
+```
+
+| 探しているもの | どこにあるか | 使い方／入り方 |
+|---|---|---|
+| ドキュメント（docs/） | [`docs/`](docs/) | リンク先のフォルダやファイルを開き、そのREADMEやガイドに従ってください。 |
+
+### 実際の形態・プラットフォーム・バージョン
+
+| 形態／プラットフォーム | どこにあるか | 正直な注記 |
+|---|---|---|
+| Guías | [docs/](docs/) | このREADMEの上のセクションに手順の詳細があります。 |
+
+著者：**Lucas Mateo Tabares Franco** · ライセンス MIT · リポジトリ：[`iglm/metodo-creacion-apps`](https://github.com/iglm/metodo-creacion-apps)
+
 <!-- donaciones-lucas-mateo -->
 ## このプロジェクトを支援する
 

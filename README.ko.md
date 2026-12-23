@@ -37,6 +37,41 @@
 
 2026-12-13부터 유효한 방법. 개인 데이터, 키, 토큰 없음. 작성자: Lucas Mateo Tabares Franco. MIT 라이선스.
 
+
+---
+
+<!-- m374-mapa-visual -->
+## 🗺️ 저장소 비주얼 맵
+
+[![Last commit](https://img.shields.io/github/last-commit/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps/commits) [![Repo size](https://img.shields.io/github/repo-size/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps) [![Top language](https://img.shields.io/github/languages/top/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
+
+이 맵은 저장소가 오늘 실제로 담고 있는 것만 요약합니다: 트리의 파일 27개, 주 언어 —, 라이선스 MIT. 위 배지는 손으로 쓴 숫자가 아니라 GitHub 동적 배지(마지막 커밋, 크기, 언어)이며, 저장소가 바뀌면 배지도 자동으로 바뀝니다.
+
+### 아키텍처와 흐름 한눈에 보기
+
+```mermaid
+flowchart LR
+  M["방법과 기록된 오류"]
+  CH["전달 체크리스트"]
+  D["전달·검증된 앱"]
+  V["검증과 증거"]
+  M --> CH
+  CH --> D
+  D --> V
+```
+
+| 찾는 것 | 어디에 있는지 | 사용법/들어가는 법 |
+|---|---|---|
+| 문서(docs/) | [`docs/`](docs/) | 링크된 폴더나 파일을 열고 그 README나 가이드를 따르세요. |
+
+### 실제 형태, 플랫폼, 버전
+
+| 형태/플랫폼 | 어디에 있는지 | 솔직한 메모 |
+|---|---|---|
+| Guías | [docs/](docs/) | 이 README 위쪽 섹션에 단계별 설명이 있습니다. |
+
+저자: **Lucas Mateo Tabares Franco** · 라이선스 MIT · 저장소: [`iglm/metodo-creacion-apps`](https://github.com/iglm/metodo-creacion-apps)
+
 <!-- donaciones-lucas-mateo -->
 ## 이 프로젝트 후원하기
 

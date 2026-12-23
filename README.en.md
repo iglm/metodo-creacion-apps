@@ -37,6 +37,41 @@ Practical and disciplined method for creating Android and Windows applications a
 
 Method in force since 2026-12-13. No personal data, keys or tokens. Author: Lucas Mateo Tabares Franco. MIT license.
 
+
+---
+
+<!-- m374-mapa-visual -->
+## 🗺️ Visual map of the repository
+
+[![Last commit](https://img.shields.io/github/last-commit/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps/commits) [![Repo size](https://img.shields.io/github/repo-size/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps) [![Top language](https://img.shields.io/github/languages/top/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
+
+This map summarises only what the repository really contains today: 27 files in the tree, main language — and MIT licence. The badges above are dynamic GitHub badges (last commit, size and language), not hand-written figures; if the repo changes, the badge changes by itself.
+
+### Architecture and flow at a glance
+
+```mermaid
+flowchart LR
+  M["Method and documented mistakes"]
+  CH["Delivery checklist"]
+  D["Delivered, verified app"]
+  V["Verification and evidence"]
+  M --> CH
+  CH --> D
+  D --> V
+```
+
+| What you want | Where it is | How to use it / get in |
+|---|---|---|
+| Documentation (docs/) | [`docs/`](docs/) | Open the linked folder or file and follow its own README or guide. |
+
+### Real forms, platforms and versions
+
+| Form / platform | Where it is | Honest note |
+|---|---|---|
+| Guías | [docs/](docs/) | Step-by-step detail in the sections above in this README. |
+
+Author: **Lucas Mateo Tabares Franco** · MIT licence · Repository: [`iglm/metodo-creacion-apps`](https://github.com/iglm/metodo-creacion-apps)
+
 <!-- donaciones-lucas-mateo -->
 ## Support this project
 

@@ -37,6 +37,41 @@ Método prático e disciplinado para criar aplicações Android e Windows em cas
 
 Método vigente desde 2026-12-13. Sem dados pessoais, chaves nem tokens. Autor: Lucas Mateo Tabares Franco. Licença MIT.
 
+
+---
+
+<!-- m374-mapa-visual -->
+## 🗺️ Mapa visual do repositório
+
+[![Last commit](https://img.shields.io/github/last-commit/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps/commits) [![Repo size](https://img.shields.io/github/repo-size/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps) [![Top language](https://img.shields.io/github/languages/top/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
+
+Este mapa resume só o que o repositório contém de verdade hoje: 27 arquivos na árvore, linguagem principal — e licença MIT. Os selos acima são dinâmicos do GitHub (último commit, tamanho e linguagem), não números escritos à mão; se o repo mudar, o selo muda sozinho.
+
+### Arquitetura e fluxo, num relance
+
+```mermaid
+flowchart LR
+  M["Método e erros documentados"]
+  CH["Checklist de entrega"]
+  D["App entregue e verificado"]
+  V["Verificação e evidência"]
+  M --> CH
+  CH --> D
+  D --> V
+```
+
+| O que você quer | Onde está | Como usar / entrar |
+|---|---|---|
+| Documentação (docs/) | [`docs/`](docs/) | Abra a pasta ou arquivo ligado e siga o seu README ou guia. |
+
+### Formas, plataformas e versões reais
+
+| Forma / plataforma | Onde está | Nota honesta |
+|---|---|---|
+| Guías | [docs/](docs/) | Detalhe passo a passo nas seções acima deste README. |
+
+Autor: **Lucas Mateo Tabares Franco** · Licença MIT · Repositório: [`iglm/metodo-creacion-apps`](https://github.com/iglm/metodo-creacion-apps)
+
 <!-- donaciones-lucas-mateo -->
 ## Apoie este projeto
 

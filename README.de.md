@@ -37,6 +37,41 @@ Praktische und disziplinierte Methode zum Erstellen von Android- und Windows-Anw
 
 Methode seit 2026-12-13 in Kraft. Keine persönlichen Daten, Schlüssel oder Tokens. Autor: Lucas Mateo Tabares Franco. MIT-Lizenz.
 
+
+---
+
+<!-- m374-mapa-visual -->
+## 🗺️ Visuelle Karte des Repositorys
+
+[![Last commit](https://img.shields.io/github/last-commit/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps/commits) [![Repo size](https://img.shields.io/github/repo-size/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps) [![Top language](https://img.shields.io/github/languages/top/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
+
+Diese Karte fasst nur zusammen, was das Repository heute wirklich enthält: 27 Dateien im Baum, Hauptsprache — und Lizenz MIT. Die Badges oben sind dynamische GitHub-Badges (letzter Commit, Größe und Sprache), keine handgeschriebenen Zahlen; ändert sich das Repo, ändert sich das Badge von selbst.
+
+### Architektur und Ablauf auf einen Blick
+
+```mermaid
+flowchart LR
+  M["Methode und dokumentierte Fehler"]
+  CH["Übergabe-Checkliste"]
+  D["Gelieferte, geprüfte App"]
+  V["Prüfung und Belege"]
+  M --> CH
+  CH --> D
+  D --> V
+```
+
+| Was du suchst | Wo es ist | Wie man es nutzt / hineinkommt |
+|---|---|---|
+| Dokumentation (docs/) | [`docs/`](docs/) | Öffne den verlinkten Ordner oder die Datei und folge der eigenen README oder Anleitung. |
+
+### Echte Formen, Plattformen und Versionen
+
+| Form / Plattform | Wo es ist | Ehrliche Notiz |
+|---|---|---|
+| Guías | [docs/](docs/) | Schritt-für-Schritt-Details in den Abschnitten oben in dieser README. |
+
+Autor: **Lucas Mateo Tabares Franco** · Lizenz MIT · Repository: [`iglm/metodo-creacion-apps`](https://github.com/iglm/metodo-creacion-apps)
+
 <!-- donaciones-lucas-mateo -->
 ## Dieses Projekt unterstützen
 

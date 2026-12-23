@@ -37,6 +37,41 @@
 
 Метод действует с 2026-12-13. Без личных данных, ключей и токенов. Автор: Lucas Mateo Tabares Franco. Лицензия MIT.
 
+
+---
+
+<!-- m374-mapa-visual -->
+## 🗺️ Визуальная карта репозитория
+
+[![Last commit](https://img.shields.io/github/last-commit/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps/commits) [![Repo size](https://img.shields.io/github/repo-size/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps) [![Top language](https://img.shields.io/github/languages/top/iglm/metodo-creacion-apps?style=flat-square)](https://github.com/iglm/metodo-creacion-apps) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
+
+Эта карта суммирует только то, что репозиторий действительно содержит сегодня: 27 файлов в дереве, основной язык — и лицензию MIT. Значки выше — динамические значки GitHub (последний коммит, размер и язык), а не цифры, написанные вручную; если репозиторий изменится, значок изменится сам.
+
+### Архитектура и поток одним взглядом
+
+```mermaid
+flowchart LR
+  M["Метод и документированные ошибки"]
+  CH["Чек-лист сдачи"]
+  D["Сданное, проверенное приложение"]
+  V["Проверка и доказательства"]
+  M --> CH
+  CH --> D
+  D --> V
+```
+
+| Что вы ищете | Где это | Как пользоваться / войти |
+|---|---|---|
+| Документация (docs/) | [`docs/`](docs/) | Откройте связанную папку или файл и следуйте его README или руководству. |
+
+### Реальные формы, платформы и версии
+
+| Форма / платформа | Где это | Честная заметка |
+|---|---|---|
+| Guías | [docs/](docs/) | Пошаговые подробности — в разделах выше этого README. |
+
+Автор: **Lucas Mateo Tabares Franco** · Лицензия MIT · Репозиторий: [`iglm/metodo-creacion-apps`](https://github.com/iglm/metodo-creacion-apps)
+
 <!-- donaciones-lucas-mateo -->
 ## Поддержать этот проект
 
